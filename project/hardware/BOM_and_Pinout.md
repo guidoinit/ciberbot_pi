@@ -1,4 +1,4 @@
-# Distinta Base Hardware (BOM) e Pinout GPIO — MediBot Pi
+# Distinta Base Hardware (BOM) e Pinout GPIO — CiberBot Pi
 **Autore:** Guido Agostini | **Licenza:** CERN-OHL-P v2
 
 ## 1. Lista Componenti (BOM)

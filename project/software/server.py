@@ -1,4 +1,4 @@
-# MediBot Pi - Backend Server (FastAPI)
+# CiberBot Pi - Backend Server (FastAPI)
 # Autore: Guido Agostini
 # Licenza: MIT License
 
@@ -21,7 +21,7 @@ try:
 except ImportError:
     HARDWARE_ATTIVO = False
 
-app = FastAPI(title="MediBot Pi API", version="1.0.0")
+app = FastAPI(title="CiberBot Pi API", version="1.0.0")
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY", ""))
 
 if HARDWARE_ATTIVO:
@@ -40,7 +40,7 @@ class TriageInput(BaseModel):
     usa_camera_referto: bool = True
 
 PROMPT_SISTEMA = (
-    "Sei l'assistente IA di pre-triage di MediBot Pi. Regole obbligatorie: "
+    "Sei l'assistente IA di pre-triage di CiberBot Pi. Regole obbligatorie: "
     "1. NON emettere mai diagnosi definitive né prescrivere farmaci. "
     "2. Analizza sintomi, parametri vitali e testo OCR di eventuali referti. "
     "3. Evidenzia in modo oggettivo eventuali valori fuori norma e genera un riassunto clinico chiaro per il medico. "

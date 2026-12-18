@@ -1,10 +1,10 @@
-// MEDIBOT PI - MODELLO PARAMETRICO SCOCCA 3D (OpenSCAD)
+// CIBERBOT PI - MODELLO PARAMETRICO SCOCCA 3D (OpenSCAD)
 // Autore: Guido Agostini
 // Licenza: CERN Open Hardware Licence v2 - Permissive (CERN-OHL-P v2)
 
 $fn = 60;
 
-module base_medibot() {
+module base_ciberbot() {
     difference() {
         // Corpo principale inclinato ergonomico
         hull() {
@@ -55,5 +55,5 @@ module testa_camera() {
 }
 
 // Renderizza i due componenti affiancati sul piatto di stampa
-base_medibot();
+base_ciberbot();
 translate([110, 260, 33]) testa_camera();

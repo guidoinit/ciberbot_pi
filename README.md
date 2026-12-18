@@ -1,4 +1,4 @@
-# MediBot Pi 🩺🤖
+# CiberBot Pi 🩺🤖
 
 [![License: MIT](https://img.shields.io/badge/Software_License-MIT-blue.svg)](LICENSE)
 [![License: CERN-OHL-P v2](https://img.shields.io/badge/Hardware_License-CERN--OHL--P--v2-green.svg)](LICENSE)
@@ -16,23 +16,23 @@
 
 ### 📋 Panoramica
 
-**MediBot Pi** è una stazione diagnostica modulare open source basata su **Raspberry Pi 5** progettata per assistere paziente e medico in due fasi:
+**CiberBot Pi** è una stazione diagnostica modulare open source basata su **Raspberry Pi 5** progettata per assistere paziente e medico in due fasi:
 1. **Pre-Triage Automatizzato con IA:** Rilevazione parametri vitali (temperatura senza contatto, battito cardiaco, SpO2) e scansione OCR dei referti cartacei con sintesi clinica per il medico.
 2. **Tele-Visita Remota:** Streaming video/audio WebRTC a bassa latenza e controllo remoto della telecamera motorizzata Pan-Tilt.
 
 ### 📂 Struttura del Repository
 
 ```text
-medibot_pi/
+ciberbot_pi/
 ├── README.md                 # Documentazione principale (IT/EN/ES/FR)
 ├── LICENSE                   # Licenza doppia Open Source (MIT + CERN-OHL-P v2)
-├── MediBot_Pi_Complete_Multilingual_Guido_Agostini.pdf
+├── CiberBot_Pi_Complete_Multilingual_Guido_Agostini.pdf
 └── project/
     ├── LICENSE               # Licenza doppia Open Source (MIT + CERN-OHL-P v2)
     ├── README.md             # Documentazione del progetto
     ├── requirements.txt      # Dipendenze Python
     ├── hardware/
-    │   ├── medibot_enclosure.scad # Modello CAD 3D parametrico OpenSCAD
+    │   ├── ciberbot_enclosure.scad # Modello CAD 3D parametrico OpenSCAD
     │   └── BOM_and_Pinout.md     # Lista componenti e schema collegamenti GPIO
     └── software/
         ├── server.py         # Backend FastAPI (Sensori, Pan-Tilt, OCR, IA)
@@ -92,23 +92,23 @@ Copyright © 2026 **Guido Agostini**.
 
 ### 📋 Overview
 
-**MediBot Pi** is an open-source modular diagnostic station based on **Raspberry Pi 5**, designed to assist patients and physicians in two stages:
+**CiberBot Pi** is an open-source modular diagnostic station based on **Raspberry Pi 5**, designed to assist patients and physicians in two stages:
 1. **AI-Assisted Automated Pre-Triage:** Vital sign detection (contactless temperature, heart rate, SpO2) and OCR scanning of paper medical reports with a clinical summary for the physician.
 2. **Remote Tele-Visit:** Low-latency WebRTC video/audio streaming and remote control of the Pan-Tilt motorized camera.
 
 ### 📂 Repository Structure
 
 ```text
-medibot_pi/
+ciberbot_pi/
 ├── README.md                 # Main documentation (IT/EN/ES/FR)
 ├── LICENSE                   # Open Source dual license (MIT + CERN-OHL-P v2)
-├── MediBot_Pi_Complete_Multilingual_Guido_Agostini.pdf
+├── CiberBot_Pi_Complete_Multilingual_Guido_Agostini.pdf
 └── project/
     ├── LICENSE               # Open Source dual license (MIT + CERN-OHL-P v2)
     ├── README.md             # Project documentation
     ├── requirements.txt      # Python dependencies
     ├── hardware/
-    │   ├── medibot_enclosure.scad # Parametric 3D CAD model (OpenSCAD)
+    │   ├── ciberbot_enclosure.scad # Parametric 3D CAD model (OpenSCAD)
     │   └── BOM_and_Pinout.md     # Bill of materials and GPIO wiring diagram
     └── software/
         ├── server.py         # FastAPI backend (Sensors, Pan-Tilt, OCR, AI)
@@ -168,23 +168,23 @@ Copyright © 2026 **Guido Agostini**.
 
 ### 📋 Descripción General
 
-**MediBot Pi** es una estación diagnóstica modular de código abierto basada en **Raspberry Pi 5**, diseñada para asistir al paciente y al médico en dos fases:
+**CiberBot Pi** es una estación diagnóstica modular de código abierto basada en **Raspberry Pi 5**, diseñada para asistir al paciente y al médico en dos fases:
 1. **Pre-Triaje Automatizado con IA:** Detección de constantes vitales (temperatura sin contacto, frecuencia cardíaca, SpO2) y escaneo OCR de informes médicos en papel con síntesis clínica para el médico.
 2. **Teleconsulta Remota:** Streaming de vídeo/audio WebRTC de baja latencia y control remoto de la cámara motorizada Pan-Tilt.
 
 ### 📂 Estructura del Repositorio
 
 ```text
-medibot_pi/
+ciberbot_pi/
 ├── README.md                 # Documentación principal (IT/EN/ES/FR)
 ├── LICENSE                   # Licencia doble Open Source (MIT + CERN-OHL-P v2)
-├── MediBot_Pi_Complete_Multilingual_Guido_Agostini.pdf
+├── CiberBot_Pi_Complete_Multilingual_Guido_Agostini.pdf
 └── project/
     ├── LICENSE               # Licencia doble Open Source (MIT + CERN-OHL-P v2)
     ├── README.md             # Documentación del proyecto
     ├── requirements.txt      # Dependencias Python
     ├── hardware/
-    │   ├── medibot_enclosure.scad # Modelo CAD 3D paramétrico OpenSCAD
+    │   ├── ciberbot_enclosure.scad # Modelo CAD 3D paramétrico OpenSCAD
     │   └── BOM_and_Pinout.md     # Lista de componentes y esquema de conexiones GPIO
     └── software/
         ├── server.py         # Backend FastAPI (Sensores, Pan-Tilt, OCR, IA)
@@ -244,23 +244,23 @@ Copyright © 2026 **Guido Agostini**.
 
 ### 📋 Présentation Générale
 
-**MediBot Pi** est une station diagnostique modulaire open source basée sur **Raspberry Pi 5**, conçue pour assister le patient et le médecin en deux étapes :
+**CiberBot Pi** est une station diagnostique modulaire open source basée sur **Raspberry Pi 5**, conçue pour assister le patient et le médecin en deux étapes :
 1. **Pré-Triage Automatisé par IA :** Détection des paramètres vitaux (température sans contact, fréquence cardiaque, SpO2) et numérisation OCR des comptes rendus papier avec une synthèse clinique destinée au médecin.
 2. **Téléconsultation à Distance :** Streaming vidéo/audio WebRTC à faible latence et contrôle à distance de la caméra motorisée Pan-Tilt.
 
 ### 📂 Structure du Dépôt
 
 ```text
-medibot_pi/
+ciberbot_pi/
 ├── README.md                 # Documentation principale (IT/EN/ES/FR)
 ├── LICENSE                   # Licence double Open Source (MIT + CERN-OHL-P v2)
-├── MediBot_Pi_Complete_Multilingual_Guido_Agostini.pdf
+├── CiberBot_Pi_Complete_Multilingual_Guido_Agostini.pdf
 └── project/
     ├── LICENSE               # Licence double Open Source (MIT + CERN-OHL-P v2)
     ├── README.md             # Documentation du projet
     ├── requirements.txt      # Dépendances Python
     ├── hardware/
-    │   ├── medibot_enclosure.scad # Modèle CAO 3D paramétrique OpenSCAD
+    │   ├── ciberbot_enclosure.scad # Modèle CAO 3D paramétrique OpenSCAD
     │   └── BOM_and_Pinout.md     # Liste des composants et schéma de câblage GPIO
     └── software/
         ├── server.py         # Backend FastAPI (Capteurs, Pan-Tilt, OCR, IA)

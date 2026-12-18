@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
   <meta charset="UTF-8">
-  <title>MediBot Pi — Console Medico Remoto</title>
+  <title>CiberBot Pi — Console Medico Remoto</title>
   <style>
     body { font-family: Arial, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 20px; }
     h2 { margin-top: 0; color: #38bdf8; }
@@ -17,10 +17,10 @@
   </style>
 </head>
 <body>
-  <h2>MediBot Pi — Console Telemedicina Medico Remoto</h2>
+  <h2>CiberBot Pi — Console Telemedicina Medico Remoto</h2>
   <div class="grid">
     <div class="panel">
-      <iframe src="https://meet.jit.si/MediBotStanzaVisita01" style="width:100%; height:440px; border:0; border-radius:8px;" allow="camera; microphone"></iframe>
+      <iframe src="https://meet.jit.si/CiberBotStanzaVisita01" style="width:100%; height:440px; border:0; border-radius:8px;" allow="camera; microphone"></iframe>
       <div style="margin-top:12px; text-align:center;">
         <button onclick="muovi(-35, 0)">⬅️ Sinistra</button>
         <button onclick="muovi(0, 0)">🎯 Centro</button>
@@ -37,7 +37,7 @@
       <div id="report">In attesa dei dati dal paziente...</div>
     </div>
   </div>
-  <footer>MediBot Pi — Autore: Guido Agostini — Open Source (MIT License)</footer>
+  <footer>CiberBot Pi — Autore: Guido Agostini — Open Source (MIT License)</footer>
   <script>
     function muovi(p, t) { fetch(`/api/muovi/${p}/${t}`, {method: 'POST'}); }
     setInterval(async () => {
