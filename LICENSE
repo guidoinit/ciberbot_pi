@@ -1,6 +1,10 @@
-MIT License
-
+OPEN SOURCE DUAL LICENSE - MEDIBOT PI
 Copyright (c) 2026 Guido Agostini
+
+================================================================================
+1. SOFTWARE LICENSE: MIT LICENSE
+Applies to all source code files (.py, .html, .js, .css) in this repository.
+================================================================================
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +23,14 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+================================================================================
+2. HARDWARE & 3D MODELS LICENSE: CERN-OHL-P v2 (Permissive)
+Applies to all CAD models (.scad, .stl), schematics, and BOM documentation.
+================================================================================
+
+This hardware design is released under the CERN Open Hardware Licence Version 2 -
+Permissive (CERN-OHL-P v2). You may use, copy, modify, manufacture, and distribute
+products based on this design, provided that attribution to the original author
+(Guido Agostini) is maintained in documentation and source files.
+Full text: https://ohwr.org/project/cernohl/wikis/Documents/CERN-OHL-version-2
