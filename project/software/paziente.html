@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>MediBot Pi — Assistente Paziente</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f0f4f8; color: #1e293b; margin: 0; padding: 20px; text-align: center; }
+    .card { max-width: 720px; margin: 0 auto; background: white; padding: 25px; border-radius: 16px; box-shadow: 0 6px 20px rgba(0,0,0,0.08); }
+    h1 { color: #0d3b66; margin-top: 0; }
+    textarea { width: 95%; height: 90px; font-size: 1.1em; padding: 12px; border-radius: 10px; border: 2px solid #cbd5e1; margin-bottom: 15px; }
+    button { background: #0d3b66; color: white; border: none; padding: 16px 28px; font-size: 1.15em; border-radius: 10px; cursor: pointer; margin: 6px; }
+    button:hover { background: #1d5b96; }
+    .btn-call { background: #059669; }
+    .status { margin-top: 15px; font-weight: bold; color: #0d3b66; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Ciao! Sono MediBot Pi 🤖</h1>
+    <p>1. Avvicina la fronte al sensore e appoggia il dito sul lettore laterale.<br>
+       2. Scrivi o detta i tuoi sintomi qui sotto e posiziona eventuali esami davanti a me.</p>
+    <textarea id="sintomi" placeholder="Es: Ho mal di gola e febbre da due giorni..."></textarea><br>
+    <button onclick="inviaTriage()">🩺 Avvia Analisi Pre-Triage IA</button>
+    <button class="btn-call" onclick="window.location.href='https://meet.jit.si/MediBotStanzaVisita01'">📹 Entra in Televisita con il Medico</button>
+    <div class="status" id="stato"></div>
+  </div>
+  <script>
+    async function inviaTriage() {
+      const sintomi = document.getElementById('sintomi').value;
+      if (!sintomi.trim()) { alert("Inserisci i tuoi sintomi prima di procedere."); return; }
+      document.getElementById('stato').innerText = "Analisi parametri vitali e referto in corso...";
+      const res = await fetch('/api/analizza-triage', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({sintomi: sintomi, usa_camera_referto: true})
+      });
+      if (res.ok) {
+        document.getElementById('stato').innerText = "✅ Dati inviati al medico! Ora puoi avviare la televisita.";
+      }
+    }
+  </script>
+</body>
+</html>

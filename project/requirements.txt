@@ -1,0 +1,7 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+gpiozero==2.0.1
+adafruit-circuitpython-mlx90614==1.2.15
+pytesseract==0.3.13
+openai==1.51.0
+pillow==10.4.0

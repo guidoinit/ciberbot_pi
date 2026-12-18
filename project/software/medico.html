@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>MediBot Pi — Console Medico Remoto</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 20px; }
+    h2 { margin-top: 0; color: #38bdf8; }
+    .grid { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; }
+    .panel { background: #1e293b; padding: 18px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
+    button { background: #2563eb; color: white; border: none; padding: 10px 16px; margin: 4px; border-radius: 6px; cursor: pointer; font-weight: bold; }
+    button:hover { background: #1d4ed8; }
+    .btn-warn { background: #d97706; }
+    .vital-box { font-size: 1.25em; background: #0f172a; padding: 12px; border-radius: 8px; margin-bottom: 15px; border-left: 4px solid #10b981; }
+    #report { white-space: pre-wrap; font-size: 0.95em; line-height: 1.45; background: #0f172a; padding: 12px; border-radius: 8px; min-height: 240px; }
+    footer { margin-top: 15px; font-size: 0.8em; color: #94a3b8; text-align: center; }
+  </style>
+</head>
+<body>
+  <h2>MediBot Pi — Console Telemedicina Medico Remoto</h2>
+  <div class="grid">
+    <div class="panel">
+      <iframe src="https://meet.jit.si/MediBotStanzaVisita01" style="width:100%; height:440px; border:0; border-radius:8px;" allow="camera; microphone"></iframe>
+      <div style="margin-top:12px; text-align:center;">
+        <button onclick="muovi(-35, 0)">⬅️ Sinistra</button>
+        <button onclick="muovi(0, 0)">🎯 Centro</button>
+        <button onclick="muovi(35, 0)">➡️ Destra</button>
+        <button class="btn-warn" onclick="muovi(0, -35)">📄 Inquadra Referto (Giù)</button>
+        <button onclick="fetch('/api/led/1', {method:'POST'})">💡 LED ON</button>
+        <button onclick="fetch('/api/led/0', {method:'POST'})">🌑 LED OFF</button>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Parametri Vitali in Diretta</h3>
+      <div class="vital-box" id="vitali">Connessione sensori...</div>
+      <h3>Sintesi Pre-Triage IA</h3>
+      <div id="report">In attesa dei dati dal paziente...</div>
+    </div>
+  </div>
+  <footer>MediBot Pi — Autore: Guido Agostini — Open Source (MIT License)</footer>
+  <script>
+    function muovi(p, t) { fetch(`/api/muovi/${p}/${t}`, {method: 'POST'}); }
+    setInterval(async () => {
+      try {
+        const res = await fetch('/api/ultimo-report');
+        const data = await res.json();
+        const v = data.vitali;
+        document.getElementById('vitali').innerText = `🌡️ ${v.temperatura}°C  |  ❤️ ${v.bpm} BPM  |  🫁 ${v.spo2}%`;
+        document.getElementById('report').innerText = data.report;
+      } catch (e) {}
+    }, 3000);
+  </script>
+</body>
+</html>
